@@ -1,1 +1,1 @@
-Welcome to the ZenScript wiki!
+idk why this is here. Go to home and documentation
