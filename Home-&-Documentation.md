@@ -12,7 +12,13 @@ This will teach you every command and how to use it in ZenScript
 ``text Text goes here`` -> ``<p>Text goes here</p>`` ⚠️ Font will be applied  
 ``title Text goes here`` -> ``<title>Text goes here</title>``  
 ``font Enter a CSS font name`` -> This will change the global font for headings and paragraphs  
-``icon Icon URL goes here`` -> ``<link rel="icon" href="Icon URL goes here" type="image/x-icon"/>``
+``icon Icon URL goes here`` -> ``<link rel="icon" href="Icon URL goes here" type="image/x-icon"/>``   
+``div`` -> ``<div>``   
+``enddiv`` -> ``</div>``  
+``tb`` -> ``<hr>``   
+``lb`` -> ``<br>``   
+``javascript`` -> ``<script>``   
+``endjavascript`` -> ``</script>``   
 
 
 
