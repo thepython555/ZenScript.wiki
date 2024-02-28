@@ -18,7 +18,10 @@ This will teach you every command and how to use it in ZenScript
 ``tb`` -> ``<hr>``   
 ``lb`` -> ``<br>``   
 ``javascript`` -> ``<script>``   
-``endjavascript`` -> ``</script>``   
+``endjavascript`` & ``endlua`` -> ``</script>``<br>
+``lua`` -> ``<script type="text/lua">``<br>
+``initlua`` -> Imports lua.vm.js from https://dumo.is-a.dev/lua.vm.js<br>
+
 
 
 
